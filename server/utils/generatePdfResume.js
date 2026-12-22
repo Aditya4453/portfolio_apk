@@ -23,7 +23,6 @@ const generatePdfResume = () => {
       const primaryColor = '#111111';
       const accentColor = '#3b82f6';
       const secondaryColor = '#4b5563';
-      const dividerColor = '#e5e7eb';
 
       // Header: Name & Contact
       doc.fontSize(22).font('Helvetica-Bold').fillColor(primaryColor).text(portfolioData.profile.name, { align: 'left' });

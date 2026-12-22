@@ -30,7 +30,7 @@ const seedDatabaseIfNeeded = async () => {
       console.log('[Seed] Populating MongoDB with initial achievements...');
       await Achievement.insertMany(portfolioData.achievements);
     }
-  } catch (err) {
+  } catch {
     console.warn('[Seed Warning]', err.message);
   }
 };
@@ -59,7 +59,7 @@ const getPortfolioData = async (req, res) => {
         achievements: achievements.length ? achievements : portfolioData.achievements,
       },
     });
-  } catch (err) {
+  } catch {
     console.error('[Portfolio Data Error]', err);
     // Graceful fallback to static data
     return res.status(200).json({
@@ -80,7 +80,7 @@ const getProjects = async (req, res) => {
       count: projects.length,
       data: projects.length ? projects : portfolioData.projects,
     });
-  } catch (err) {
+  } catch {
     return res.status(200).json({
       success: true,
       data: portfolioData.projects,
@@ -99,7 +99,7 @@ const getSkills = async (req, res) => {
       count: skills.length,
       data: skills.length ? skills : portfolioData.skills,
     });
-  } catch (err) {
+  } catch {
     return res.status(200).json({
       success: true,
       data: portfolioData.skills,
@@ -118,7 +118,7 @@ const getTimeline = async (req, res) => {
       count: timeline.length,
       data: timeline.length ? timeline : portfolioData.timeline,
     });
-  } catch (err) {
+  } catch {
     return res.status(200).json({
       success: true,
       data: portfolioData.timeline,
@@ -137,7 +137,7 @@ const getAchievements = async (req, res) => {
       count: achievements.length,
       data: achievements.length ? achievements : portfolioData.achievements,
     });
-  } catch (err) {
+  } catch {
     return res.status(200).json({
       success: true,
       data: portfolioData.achievements,

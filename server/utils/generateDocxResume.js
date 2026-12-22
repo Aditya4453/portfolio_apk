@@ -1,4 +1,4 @@
-const { Document, Packer, Paragraph, TextRun, HeadingLevel, BorderStyle } = require('docx');
+const { Document, Packer, Paragraph, TextRun, HeadingLevel } = require('docx');
 const portfolioData = require('../data/portfolioData');
 
 const generateDocxResume = async () => {

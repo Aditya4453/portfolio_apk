@@ -8,7 +8,7 @@
       "destination": "https://portfolio-apk.onrender.com/api/:path*"
     },
     {
-      "source": "/((?!assets|favicon|icons|hero_photo|AM_Resume).*)",
+      "source": "/((?!assets|v5|AM_Resume).*)",
       "destination": "/index.html"
     }
   ]
